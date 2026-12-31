@@ -1,0 +1,8 @@
+const { TikTokLiveConnection, WebcastPushConnection } = require('tiktok-live-connector');
+exports.connect = async (name, emit) => {
+ const C = TikTokLiveConnection || WebcastPushConnection;
+ const c = new C(name); const user = d => d.user?.uniqueId || d.uniqueId || d.user?.nickname || d.nickname || 'Unknown';
+ c.on('gift', d=>{if((d.giftType ?? d.gift?.giftType)===1 && !d.repeatEnd)return; const count=Number(d.diamondCount ?? d.gift?.diamondCount ?? d.giftDetails?.diamondCount ?? 0)*Number(d.repeatCount||1);if(count>0)emit('gift',user(d),count)});
+ c.on('like',d=>emit('like',user(d),Number(d.likeCount||1))); c.on('follow',d=>emit('follow',user(d),1)); c.on('share',d=>emit('share',user(d),1)); c.on('disconnected',()=>emit('status','disconnected',0)); c.on('error',()=>emit('status','error',0));
+ try {await c.connect();return c} catch(e){try{await c.disconnect()}catch{} throw e}
+};

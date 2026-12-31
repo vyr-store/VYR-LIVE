@@ -1,0 +1,1 @@
+{"name":"vyr-live","version":"0.2.0","private":true,"scripts":{"start":"node server.js"},"engines":{"node":">=20"},"dependencies":{"express":"^4.21.2","tiktok-live-connector":"^2.1.0","dotenv":"^16.4.7"}}
