@@ -1,0 +1,2 @@
+VYR LIVE 27.0 — 2027 EDITION
+Based on prior V28 archive; adds sidebar shortcuts and browser-local appearance preferences with import/export. Cloud sync and live integrations not tested.
