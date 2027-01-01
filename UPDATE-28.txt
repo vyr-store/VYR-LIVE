@@ -1,0 +1,1 @@
+V28: live participant metadata, avatar controls, latest events and questions. Requires live integration testing. Existing sessions remain in memory.
