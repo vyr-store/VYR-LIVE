@@ -1,0 +1,1 @@
+Upload server.js, bot.js, tiktok.js and package.json at root; public files inside public. Back up current deployment. Reply lists use random selection, dhikr rotates. Empty list disables that reply. Settings remain in server memory; no automatic TikTok chat sending. No payment. Existing features carried forward from v22.
