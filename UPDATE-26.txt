@@ -1,0 +1,1 @@
+V26: 10 recolorable SVG frame silhouettes in main studio. Existing separate editors and server unchanged. Browser/live testing pending.

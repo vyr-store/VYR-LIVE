@@ -1,0 +1,1 @@
+19 new gallery choices in Studio: 7 supplied raster assets and 12 SVG frames. Raster icons/colors are fixed. Separate Stream Bar and extras editors unchanged. No live testing. Server unchanged from v24. Back up before replacing.
