@@ -1,0 +1,3 @@
+VYR LIVE 30 — upload server.js to repository root and all included public files to public/.
+Keep all other files. After deployment succeeds, streamlabs.js can be removed; server no longer loads it. No TikTok or Render environment changes needed now.
+Manual donations are session-only and not verified payments. QR image is local preview/storage only. Existing TikTok connector remains experimental. No live or browser end-to-end test performed. Keep existing public legal pages and verification file.
